@@ -13,6 +13,9 @@ Evaluation:
 Conclusion:
 Input: [1,2,2]
 Output: [ [1], [2], [1,2], [2,2], [1,2,2] ]
+### Task-2
+2)	Concatenate two dictionaries and sort the concatenated dictionary by value. 
+### Task-3
 ### Question-4:
 Go to https://catalog.umkc.edu/course-offerings/graduate/comp-sci/and fetch the course name and overview of course. Hint: Use BeautifulSoup package. 
 Solution: 
@@ -30,7 +33,7 @@ In order to fetch the course name and overview of the course, the console says u
  This would be sufficient for beautifulSoup to do its job. The printing of each course work and the overview of the course can be done by running a loop on the whole set of data and storing it in an output file. In my case it is “hello.txt”.
  
 
-Question-5:
+### Question-5:
 Pick any dataset from the dataset sheet in the class sheet or online which includes both numeric and non-numeric features a.  Perform  exploratory  data  analysis  on  the  data  set  and plot  different patterns(like Handling null values, removing the features not correlated to the target class, encoding the categorical features, ...) b. Apply the three classification algorithms Naïve Bayes, SVM and KNN on the chosen data set and report which classifier gives better result.
 Solution:
 The dataset which we’ve taken in order to solve this problem is from “Kaggle-an open source of datasets for machine learning”. We have taken the titanic survival dataset wherein it has various fields which contain numeric values (age, passenger id, pclass, etc.) as well as the non-numeric (sex, name, etc.). 
@@ -44,9 +47,10 @@ Here, in order to find out the relationship of survived column with respect to a
 •	By doing so, we split our data into 70% train and 30% test datasets and took the x and y values accordingly
 •	Now, using the three classification algorithms, mentioned - Naïve Bayes, SVM and KNN on the dataset, found out the value in the Naïve Bayes is more accurate than the other two algorithms
 •	Screenshots attached below:
+### Task -6### 
      
 
-Question-7:
+### Question-7:
 Write a program in which take an Input file, use the simple approach below to summarize a text file: Link to input file: https://umkc.app.box.com/s/7by0f4540cdbdp3pm60h5fxxffefsvrw. 
 a. Read the data from a file.
 b. Tokenize the text into words and apply lemmatization technique on each word.
