@@ -1,4 +1,18 @@
 # Python Lab WiKi
+### Task 1:
+ In this task the set of the integers are given as user input we need print all the possible subsets of which can have duplicates but don’t include the null subset.
+Workflow:
+Giving the sample array as [ ] 
+Taking the input from the user 
+looping for the getting the values to the array
+Declaring the empty list 
+using for loop for the range of 2 power m
+Parameters:
+The no of the elements, the elements and their subsets 
+Evaluation:
+Conclusion:
+Input: [1,2,2]
+Output: [ [1], [2], [1,2], [2,2], [1,2,2] ]
 ### Question-4:
 Go to https://catalog.umkc.edu/course-offerings/graduate/comp-sci/and fetch the course name and overview of course. Hint: Use BeautifulSoup package. 
 Solution: 
